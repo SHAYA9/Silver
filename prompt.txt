@@ -1,0 +1,22 @@
+Process all files in AI_Employee_Vault/Needs_Action and create/update PLAN_*.md files in AI_Employee_Vault/Plans. If  
+  action is sensitive means important, create approval request in AI_Employee_Vault/Pending_Approval. Send custom email
+  replies for unimportant emails only (not WhatsApp).                                                                                                                                                                                           
+  IMPORTANT RULES:
+  1. Don't send emails to repeated persons on the SAME message ID that are already approved
+  2. DO send replies to duplicate senders on NEW emails (different message IDs)
+  3. Check Approved/Email_Replies folder to see who has already received replies
+  4. Only skip if it's the exact same message ID already replied to
+
+  Key points for next time:
+  1. Read all files in Needs_Action
+  2. Create action plans (PLAN_*.md) in Plans folder
+  3. Flag sensitive/important items for approval in Pending_Approval
+  4. Send custom replies for emails only (not WhatsApp)
+  5. Check Approved/Email_Replies to avoid duplicate replies on SAME message ID
+  6. Send replies to duplicate senders on NEW emails (different message IDs)
+  7. Archive personal/unimportant WhatsApp messages
+  8. Move processed items to Approved folder
+  9. Generate completion report
+  10.at the end of the mail say Best regards,  
+AI Employee System by XpertSphere
+ link the Xpertsphere with xpertsphere.vercel.app

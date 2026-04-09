@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(python3:*)",
+      "Bash(head:*)",
+      "Bash(ls -lh *.py)",
+      "Bash(wc:*)",
+      "Bash(cd D:\\\\IT\\\\Hackthon 0\\\\Bronze:*)",
+      "Bash(cd D:\\\\IT\\\\Hackthon 0\\\\Silver:*)",
+      "Bash(ls -lh *.py *.md *.txt *.bat *.sh)",
+      "Bash(sort:*)",
+      "Bash(tasklist:*)",
+      "Bash(true:*)",
+      "Bash(pkill:*)",
+      "Bash(ls -lh *.md)",
+      "Bash(cd D:\\\\IT\\\\Hackthon 0\\\\wastSilver:*)"
+    ]
+  }
+}
